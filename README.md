@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/IO-Concurrent/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/IO-Concurrent/actions)
 # NAME
 
 IO::Concurrent - Concurrent I/O framework
